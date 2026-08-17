@@ -1,3 +1,5 @@
+
+
 # CMSpider
 一个针对CMS结构网站的分布式通用爬虫框架
 
@@ -34,6 +36,7 @@ config = {
     # 爬虫基础配置
     "basic": {
         "timeout": 5,  # 连接超时时间
+        "sleep": 0,  # 爬取间隔时间
         "max_thread": 10,  # 最大线程
         "header": {"User-Agent": "Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36(KHTML, like Gecko) "
                                  "Chrome/59.0.3071.86 Safari/537.36",
